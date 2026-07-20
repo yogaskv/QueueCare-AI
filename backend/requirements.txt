@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+python-multipart
+opencv-python
+ultralytics
+numpy
+pandas
+scipy
+websockets
+reportlab
+sqlalchemy
+filterpy
+lapx
